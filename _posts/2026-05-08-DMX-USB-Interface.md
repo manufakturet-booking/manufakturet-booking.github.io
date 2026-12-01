@@ -2,7 +2,7 @@
 category: ld
 tags: Lighting-Accessories
 quantity: 5
-aaunumbers: AAU35136 AAU35137 AAU35138 AAU35139 AAU35140
+aaunumbers: AAUX25136 AAUX25137 AAUX25138 AAUX25139 AAUX25140
 ---
 
 ![DMX USB Interface](/assets/images/equip/entec.png)
